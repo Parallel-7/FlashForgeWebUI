@@ -1,3 +1,6 @@
+> **📦 This repository has moved to GitLab:** https://gitlab.com/parallel-7/FlashForgeWebUI
+> This GitHub copy is no longer updated.
+
 <div align="center">
   <h1>FlashForge WebUI</h1>
 </div>
@@ -274,7 +277,7 @@ pnpm run check
 FF_EMULATOR_ROOT=/path/to/flashforge-emulator-v2 pnpm run test:e2e
 ```
 
-Unit tests live alongside the source under `src/` (`*.test.ts`) and run through Jest. The browser E2E suite under `tests/e2e/` builds the app and drives it with Playwright against [flashforge-emulator-v2](https://github.com/GhostTypes/flashforge-emulator-v2). CI runs both on every push and pull request to `main` and `alpha`.
+Unit tests live alongside the source under `src/` (`*.test.ts`) and run through Jest. The browser E2E suite under `tests/e2e/` builds the app and drives it with Playwright against [flashforge-emulator-v2](https://gitlab.com/GhostTypes/flashforge-emulator-v2). CI runs both on every push and pull request to `main` and `alpha`.
 
 <div align="center">
   <h2>Building from Source</h2>
@@ -335,7 +338,7 @@ All development happens on the `alpha` branch. Fork the repo, branch from `alpha
 
 | Project | Role |
 | --- | --- |
-| **[ff-5mp-api-ts](https://github.com/GhostTypes/ff-5mp-api-ts)** | FlashForge API Client Library |
+| **[ff-5mp-api-ts](https://gitlab.com/GhostTypes/ff-5mp-api-ts)** | FlashForge API Client Library |
 | **[slicer-meta](https://github.com/Parallel-7/slicer-meta)** | Printer Metadata & Model Utilities |
 | **[FlashForgeUI-Electron](https://github.com/Parallel-7/FlashForgeUI-Electron)** | Original Desktop Application |
 | **[Spoolman](https://github.com/Donkie/Spoolman)** | Filament Management |
